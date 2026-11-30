@@ -1,0 +1,53 @@
+name = "nanhe-kadam-public-school"
+main = "src/worker.js"
+compatibility_date = "2026-11-30"
+compatibility_flags = ["nodejs_compat"]
+workers_dev = true
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+run_worker_first = true
+
+[[d1_databases]]
+binding = "DB"
+database_name = "nkps-production"
+database_id = "REPLACE_WITH_PRODUCTION_D1_DATABASE_ID"
+
+[[kv_namespaces]]
+binding = "RATE_KV"
+id = "REPLACE_WITH_PRODUCTION_KV_NAMESPACE_ID"
+
+[[r2_buckets]]
+binding = "BACKUPS"
+bucket_name = "nkps-backups"
+
+[vars]
+SCHOOL_NAME = "Nanhe Kadam Public School"
+ALLOWED_ORIGIN = "https://YOUR-PRODUCTION-HOSTNAME"
+TURNSTILE_SITE_KEY = "REPLACE_WITH_PUBLIC_TURNSTILE_SITE_KEY"
+
+[triggers]
+crons = ["17 18 * * *"]
+
+# Keep staging isolated. Fill in its D1/KV IDs before deploying the staging environment.
+[env.staging]
+name = "nanhe-kadam-staging"
+
+[env.staging.vars]
+SCHOOL_NAME = "Nanhe Kadam Public School (Staging)"
+ALLOWED_ORIGIN = "https://YOUR-STAGING-HOSTNAME"
+TURNSTILE_SITE_KEY = "REPLACE_WITH_STAGING_PUBLIC_SITE_KEY"
+
+[[env.staging.d1_databases]]
+binding = "DB"
+database_name = "nkps-staging"
+database_id = "REPLACE_WITH_STAGING_D1_DATABASE_ID"
+
+[[env.staging.kv_namespaces]]
+binding = "RATE_KV"
+id = "REPLACE_WITH_STAGING_KV_NAMESPACE_ID"
+
+[[env.staging.r2_buckets]]
+binding = "BACKUPS"
+bucket_name = "nkps-staging-backups"

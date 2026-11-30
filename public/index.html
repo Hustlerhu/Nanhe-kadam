@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f7d9c6">
+  <meta name="description" content="Nanhe Kadam Public School — little steps, limitless wonder. Bihar Sharif, Nalanda.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; form-action 'self'; upgrade-insecure-requests; img-src 'self' data: blob:; font-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'sha256-9obGj8z39p4m6ucsIZcewQIRZID5j0XExW7oVQyyKu0=' https://cdn.jsdelivr.net https://challenges.cloudflare.com; connect-src 'self' https://cdn.jsdelivr.net https://challenges.cloudflare.com https:; frame-src https://challenges.cloudflare.com; media-src 'self' blob:;">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <link rel="manifest" href="/manifest.json">
+  <link rel="stylesheet" href="/css/tokens.css">
+  <link rel="stylesheet" href="/css/layout.css">
+  <link rel="stylesheet" href="/css/animations.css">
+  <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.165.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.165.0/examples/jsm/"}}</script>
+  <title>Nanhe Kadam Public School · Bihar Sharif</title>
+</head>
+<body>
+  <a class="skip-link" href="#programs">Skip to programs</a>
+  <main>
+    <section id="hero" aria-labelledby="school-title">
+      <div class="hero-sky" aria-hidden="true"></div>
+      <canvas id="hero-3d-canvas" aria-label="Interactive three-dimensional view of the Nanhe Kadam campus" role="img"></canvas>
+      <header class="nav glass" id="topNav">
+        <a class="brand" href="#hero" aria-label="Nanhe Kadam Public School home">
+          <span class="brand-seal" aria-hidden="true"><span>NK</span><i>✦</i></span>
+          <span class="brand-name">Nanhe Kadam</span>
+        </a>
+        <nav class="nav-links" aria-label="Main navigation">
+          <a href="#hero">Home</a><a href="#about">About us</a><a href="#programs">Programs</a><a href="#contact">Contacts</a>
+        </nav>
+        <div class="nav-actions">
+          <span class="pill fps" id="fps" aria-live="off">— FPS</span>
+          <button class="pill theme-button" id="themeToggle" type="button" aria-pressed="false" aria-label="Toggle day and night theme"><span class="theme-icon" aria-hidden="true">☾</span><span class="theme-label">Day/Night</span></button>
+          <button class="pill menu-button" id="menuToggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobileNav">☰</button>
+        </div>
+      </header>
+      <nav class="mobile-nav glass" id="mobileNav" aria-label="Mobile navigation" hidden>
+        <a href="#hero">Home</a><a href="#about">About us</a><a href="#programs">Programs</a><a href="#contact">Contacts</a>
+      </nav>
+      <div class="hero-copy mist-in">
+        <p class="hero-kicker">A place to learn, play and bloom</p>
+        <h1 id="school-title">NANHE KADAM</h1>
+        <p class="school-subtitle">PUBLIC SCHOOL <span aria-hidden="true">·</span> Bihar Sharif, Nalanda</p>
+      </div>
+      <div class="hero-caption"><p>Little steps. Limitless wonder.</p><a href="#programs">Explore our campus <span aria-hidden="true">→</span></a></div>
+      <form class="booking glass" id="bookingForm" aria-labelledby="bookingTitle">
+        <h2 id="bookingTitle">Admission booking card</h2>
+        <div class="booking-grid">
+          <label class="sr-only" for="classSelect">Select Class</label>
+          <select id="classSelect" name="class_name" required><option value="">Select Class</option></select>
+          <div class="date-picker-wrap">
+            <button class="field-button" id="visitDateButton" type="button" aria-haspopup="dialog" aria-expanded="false"><span id="visitDateLabel">Visit Date</span><span aria-hidden="true">▦</span></button>
+            <input id="visitDate" name="visit_date" type="hidden" value="">
+            <div class="calendar-popover glass" id="calendarPopover" role="dialog" aria-label="Choose a campus visit date" hidden></div>
+          </div>
+          <label class="sr-only" for="sessionSelect">Session</label>
+          <select id="sessionSelect" name="session" required><option value="">Session</option></select>
+          <button class="cta apply-cta" type="submit">Apply Now <span aria-hidden="true">→</span></button>
+        </div>
+      </form>
+    </section>
+
+    <section class="section intro-section" id="about" aria-labelledby="introTitle">
+      <div class="section-heading">
+        <span class="badge">✨ A PLACE TO BLOOM</span>
+        <h2 id="introTitle">Nurturing from Day One</h2>
+        <p>Inviting young minds to learn with care, play with purpose and grow with confidence.</p>
+      </div>
+    </section>
+
+    <section class="section programs-section" id="programs" aria-labelledby="programTitle">
+      <div class="program-grid" id="programGrid">
+        <article class="program-card" data-program="playgroup" data-color="peach">
+          <span class="star" aria-hidden="true">★</span><img class="card-art" src="/assets/cards/playgroup.png" width="1024" height="1024" alt="Toy train, stacking rings and teddy bear learning scene" loading="lazy"><h3>Playgroup</h3>
+          <div class="card-actions"><button class="explore" type="button">Explore <span aria-hidden="true">→</span></button><button class="activity" type="button" data-activity="Playgroup">Activity Log</button></div>
+        </article>
+        <article class="program-card" data-program="nursery" data-color="lavender">
+          <span class="star" aria-hidden="true">★</span><img class="card-art" src="/assets/cards/nursery.png" width="1024" height="1024" alt="Alphabet blocks, painting easel and potted plants" loading="lazy"><h3>Nursery</h3>
+          <div class="card-actions"><button class="explore" type="button">Explore <span aria-hidden="true">→</span></button><button class="activity" type="button" data-activity="Nursery">Activity Log</button></div>
+        </article>
+        <article class="program-card" data-program="lkg" data-color="mint">
+          <span class="star" aria-hidden="true">★</span><img class="card-art" src="/assets/cards/lkg.png" width="1024" height="1024" alt="Storybooks, globe and colorful crayons" loading="lazy"><h3>LKG</h3>
+          <div class="card-actions"><button class="explore" type="button">Explore <span aria-hidden="true">→</span></button><button class="activity" type="button" data-activity="LKG">Activity Log</button></div>
+        </article>
+        <article class="program-card" data-program="smart_class" data-color="sky">
+          <span class="star" aria-hidden="true">★</span><img class="card-art" src="/assets/cards/smart_class.png" width="1024" height="1024" alt="Interactive display, tablet and friendly robots" loading="lazy"><h3>Smart Class</h3>
+          <div class="card-actions"><button class="explore" type="button">Explore <span aria-hidden="true">→</span></button><button class="activity" type="button" data-activity="Smart Class">Activity Log</button></div>
+        </article>
+        <article class="program-card" data-program="ukg" data-color="rose">
+          <span class="star" aria-hidden="true">★</span><img class="card-art" src="/assets/cards/ukg.png" width="1024" height="1024" alt="Abacus, paint palette and friendly teddy" loading="lazy"><h3>UKG</h3>
+          <div class="card-actions"><button class="explore" type="button">Explore <span aria-hidden="true">→</span></button><button class="activity" type="button" data-activity="UKG">Activity Log</button></div>
+        </article>
+        <article class="program-card" data-program="primary_wing" data-color="lemon">
+          <span class="star" aria-hidden="true">★</span><img class="card-art" src="/assets/cards/primary_wing.png" width="1024" height="1024" alt="Primary textbooks, microscope and magnifying glass" loading="lazy"><h3>Primary Wing Class 1–5</h3>
+          <div class="card-actions"><button class="explore" type="button">Explore <span aria-hidden="true">→</span></button><button class="activity" type="button" data-activity="Primary Wing Class 1–5">Activity Log</button></div>
+        </article>
+        <article class="program-card" data-program="play_arena" data-color="mint">
+          <span class="star" aria-hidden="true">★</span><img class="card-art" src="/assets/cards/play_arena.png" width="1024" height="1024" alt="Outdoor play arena with slide, swing and trees" loading="lazy"><h3>Safe Play Arena</h3>
+          <div class="card-actions"><button class="explore" type="button">Explore <span aria-hidden="true">→</span></button><button class="activity" type="button" data-activity="Safe Play Arena">Activity Log</button></div>
+        </article>
+        <article class="program-card" data-program="gps_transport" data-color="sky">
+          <span class="star" aria-hidden="true">★</span><img class="card-art" src="/assets/cards/gps_transport.png" width="1024" height="1024" alt="School bus and GPS route marker" loading="lazy"><h3>GPS Transport &amp; Daycare</h3>
+          <div class="card-actions"><button class="explore" type="button">Explore <span aria-hidden="true">→</span></button><button class="activity" type="button" data-activity="GPS Transport & Daycare">Activity Log</button></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact" aria-labelledby="contactTitle">
+      <div class="section-heading"><span class="badge">COME SAY HELLO</span><h2 id="contactTitle">Every little step matters.</h2><p>Nanhe Kadam Public School · Bihar Sharif, Nalanda</p><a class="pill" href="mailto:admissions@nanhekadam.example">Contact admissions <span aria-hidden="true">→</span></a></div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><span>© <span id="year"></span> Nanhe Kadam Public School</span><a href="#hero">Back to top ↑</a></footer>
+  <button class="pill admin-open" id="adminOpen" type="button" aria-controls="adminSheet" aria-expanded="false">Staff sign in</button>
+
+  <!-- Staff data is not present in this document; it is inserted after a successful authenticated bootstrap. -->
+  <aside class="admin-sheet glass" id="adminSheet" aria-label="Admin command center" aria-hidden="true" inert>
+    <div class="sheet-grabber" aria-hidden="true"></div>
+    <button class="close" id="adminClose" type="button" aria-label="Close command center">×</button>
+    <div id="adminContent"><h2>ADMIN PORTAL • COMMAND CENTER</h2><p>Sign in to access staff tools.</p></div>
+  </aside>
+
+  <div class="modal" id="loginModal" role="dialog" aria-modal="true" aria-labelledby="loginTitle" hidden>
+    <form class="modal-card glass" id="loginForm">
+      <button class="close" type="button" id="loginClose" aria-label="Close sign in">×</button>
+      <span class="eyebrow">STAFF ACCESS</span><h2 id="loginTitle">Admin sign in</h2><p>Secure access protected by your school credentials and Cloudflare Turnstile.</p>
+      <label for="adminPassword">Password</label><input type="password" id="adminPassword" name="password" autocomplete="current-password" required minlength="8" maxlength="256">
+      <div id="turnstileWidget" class="turnstile-widget" aria-label="Cloudflare Turnstile challenge"></div><input type="hidden" id="turnstileToken" name="turnstile_token">
+      <p id="loginError" class="form-status" role="status" aria-live="polite"></p><button class="cta" type="submit">Sign in securely</button>
+    </form>
+  </div>
+
+  <div class="modal application-modal" id="applicationModal" role="dialog" aria-modal="true" aria-labelledby="applicationTitle" hidden>
+    <form class="modal-card glass application-card" id="applicationForm" novalidate>
+      <button class="close" type="button" id="applicationClose" aria-label="Close admission enquiry">×</button>
+      <span class="eyebrow">ADMISSIONS · <span id="applicationStepLabel">STEP 1 OF 3</span></span>
+      <h2 id="applicationTitle">Tell us about your child</h2>
+      <div class="step-progress" aria-hidden="true"><i></i></div>
+      <section class="application-step" data-step="0"><label for="applicantName">Child’s name</label><input id="applicantName" name="applicant_name" autocomplete="given-name" maxlength="100" required><label for="applicationClass">Class</label><select id="applicationClass" name="class_name" required></select></section>
+      <section class="application-step" data-step="1" hidden><label for="guardianName">Parent or guardian</label><input id="guardianName" name="guardian_name" autocomplete="name" maxlength="100" required><label for="guardianEmail">Email address</label><input id="guardianEmail" name="email" type="email" autocomplete="email" maxlength="160" required><label for="guardianPhone">Phone number</label><input id="guardianPhone" name="phone" type="tel" autocomplete="tel" maxlength="24" required></section>
+      <section class="application-step" data-step="2" hidden><p class="review-intro">Please check the details before sending your enquiry.</p><div class="review-summary" id="applicationReview"></div><label for="applicationMessage">Anything else we should know? <span class="optional">Optional</span></label><textarea id="applicationMessage" name="message" rows="3" maxlength="1000"></textarea><label class="consent-label"><input type="checkbox" id="guardianConsent" required><span>I am the parent/guardian and consent to the school contacting me about this enquiry.</span></label></section>
+      <p id="applicationError" class="form-status" role="status" aria-live="polite"></p>
+      <div class="step-actions"><button class="pill" type="button" id="applicationBack" hidden>Back</button><button class="cta" type="button" id="applicationNext">Continue →</button><button class="cta" type="submit" id="applicationSubmit" hidden>Send enquiry →</button></div>
+    </form>
+  </div>
+
+  <div class="detail" id="detail" role="dialog" aria-modal="true" aria-labelledby="detailTitle" aria-hidden="true" inert>
+    <article class="detail-panel glass"><button class="close" id="detailClose" type="button" aria-label="Close program details">×</button><span class="badge">OUR PROGRAMS</span><img id="detailArt" class="detail-art" src="" alt=""><h2 id="detailTitle"></h2><p id="detailText"></p><button class="pill" id="activityLog" type="button">Activity highlights</button></article>
+  </div>
+
+  <script src="/js/config.js" defer></script>
+  <script src="/js/shaders.js" defer></script>
+  <script src="/js/pbr-textures.js" defer></script>
+  <script src="/js/worlds3d.js" defer></script>
+  <script src="/js/engine120fps.js" defer></script>
+  <script src="/js/cloud-failover.js" defer></script>
+  <script src="/js/ui-flight.js" defer></script>
+  <script src="/js/admin-client.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "name": "Nanhe Kadam Public School",
+  "short_name": "Nanhe Kadam",
+  "description": "Little steps. Limitless wonder. Bihar Sharif, Nalanda.",
+  "lang": "en-IN",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f7d9c6",
+  "theme_color": "#f7d9c6",
+  "categories": ["education", "kids"],
+  "icons": []
+}

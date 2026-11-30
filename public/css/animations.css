@@ -1,0 +1,13 @@
+@keyframes mist-right-to-left{0%{opacity:.12;clip-path:inset(0 0 0 100%);transform:translate3d(24px,0,0);filter:blur(8px)}68%{opacity:1;filter:blur(1px)}100%{opacity:1;clip-path:inset(0);transform:translate3d(0,0,0);filter:blur(0)}}
+@keyframes orbital-pulse{0%,100%{transform:scale(.96);opacity:.68}50%{transform:scale(1.04);opacity:1}}
+@keyframes card-sheen{0%{left:-65%;opacity:0}20%{opacity:.8}100%{left:130%;opacity:0}}
+@keyframes badge-glow{0%,100%{box-shadow:0 0 12px rgba(68,220,143,.3)}50%{box-shadow:0 0 25px rgba(68,220,143,.68)}}
+@keyframes slow-float{0%,100%{transform:translate3d(0,0,0)}50%{transform:translate3d(0,-7px,0)}}
+.mist-in{animation:mist-right-to-left 1.25s cubic-bezier(.2,.75,.2,1) both}
+#nkps-world-rail::before,#nkps-world-rail::after{position:absolute;z-index:-1;inset:-18px -13px;border:1px solid rgba(255,255,255,.43);border-radius:50%;content:"";pointer-events:none;animation:orbital-pulse 5s ease-in-out infinite}
+#nkps-world-rail::after{inset:-34px -25px;border-color:rgba(255,255,255,.27);animation-delay:-2.5s}
+#nkps-world-rail button{position:relative;z-index:1;animation:slow-float 5.8s ease-in-out infinite}
+#nkps-world-rail button:nth-child(2){animation-delay:-1.5s}#nkps-world-rail button:nth-child(3){animation-delay:-3s}
+#adminContent .security{animation:badge-glow 2.7s ease-in-out infinite}
+.program-card{will-change:transform}
+@media(prefers-reduced-motion:reduce){.mist-in,#nkps-world-rail::before,#nkps-world-rail::after,#nkps-world-rail button,#adminContent .security{animation:none!important}.program-card{will-change:auto}}

@@ -1,0 +1,109 @@
+{
+  "generator": "phase1 Python trimesh + pyrender",
+  "seed": 260430,
+  "models": {
+    "campus_island.glb": {
+      "triangles": 112222,
+      "meshes": 734,
+      "bytes": 9512396
+    },
+    "montessori_island.glb": {
+      "triangles": 47620,
+      "meshes": 193,
+      "bytes": 2976884
+    },
+    "admissions_rocket.glb": {
+      "triangles": 41948,
+      "meshes": 96,
+      "bytes": 2858020
+    }
+  },
+  "cards": {
+    "playgroup.png": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 1030632,
+      "sha256": "ba16b3368c819facd3878d25a297e3351dbe1e30e6d40bee32cd5db31d8a1eb6"
+    },
+    "nursery.png": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 1001483,
+      "sha256": "f56057609c9b19dd8594c0468c9f9e8375f2e219ebb9de0e024d95ad8f1283f6"
+    },
+    "lkg.png": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 836841,
+      "sha256": "bc93d8349361888681f96c561f87a9d7c22c602537f7fe413b262f8e4bde9b4d"
+    },
+    "smart_class.png": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 986777,
+      "sha256": "389c871bcbe69030d68e5736d77a7893fa1917d95c11ee5165a5ed702c49a2d3"
+    },
+    "ukg.png": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 1030031,
+      "sha256": "0735497df885133b7745913644e66a98dc2a8b8971ababecd620e5307673b1a6"
+    },
+    "primary_wing.png": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 817692,
+      "sha256": "11fad573f70f52016ee4a4c9b6ba360a4ebd9f5d49ba1b560cb2099012f9ebcf"
+    },
+    "play_arena.png": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 861117,
+      "sha256": "b262e052963525e553dc1e155235d216ab9d214d1b0f2fe28945dde5d8de762d"
+    },
+    "gps_transport.png": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 848209,
+      "sha256": "3997300e7d96385f7ca171a5728edc870a29033a55249332bfe75183fafbb565"
+    }
+  },
+  "textures": {
+    "terracotta_albedo.png": {
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGB",
+      "bytes": 126680
+    },
+    "terracotta_bump.png": {
+      "width": 1024,
+      "height": 1024,
+      "mode": "L",
+      "bytes": 87339
+    },
+    "stucco_albedo.png": {
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGB",
+      "bytes": 495711
+    },
+    "grass_albedo.png": {
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGB",
+      "bytes": 424516
+    },
+    "cobblestone_albedo.png": {
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGB",
+      "bytes": 809672
+    },
+    "cloud_sprite.png": {
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGBA",
+      "bytes": 5693
+    }
+  }
+}
